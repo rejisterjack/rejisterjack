@@ -1,3 +1,5 @@
+![AI applications, from interface to integration. Full-stack, AI agents, RAG](Fresh-profile-banner.png)
+
 # Rupam Das
 
 Software Engineer in Bengaluru building full-stack products, AI agents and RAG. Open to Full-Stack Engineer, AI/LLM Engineer and Forward Deployed Engineer roles, remote or in Bengaluru.
